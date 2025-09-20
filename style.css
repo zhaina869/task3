@@ -1,0 +1,94 @@
+/* Стили для заголовка страницы */
+#page-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Таблица */
+table {
+  border-collapse: collapse;  /* Объединяет границы */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0 auto;
+  width: 80%;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #333;  /* Черная граница для ячеек */
+  text-align: center;
+}
+
+th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+td {
+  background-color: #f9f9f9; /* Светлый фон для ячеек */
+}
+
+/* Альтернативные цвета строк */
+tbody tr:nth-child(even) {
+  background-color: #f2f2f2;  /* Цвет для четных строк */
+}
+
+/* Подсвеченная строка — class-селектор */
+.highlight-row {
+  background-color: #ffeb3b;
+  font-weight: bold;
+}
+
+/* Отступы для таблицы */
+table {
+  margin-bottom: 30px;  /* Добавляем отступ снизу */
+}
+/* Стили для формы */
+.feedback-form {
+  width: 400px;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.feedback-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.feedback-form input[type="text"],
+.feedback-form input[type="email"],
+.feedback-form select,
+.feedback-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.feedback-form input[type="radio"] {
+  margin-right: 5px;
+}
+
+.feedback-form button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.feedback-form button:hover {
+  background-color: #45a049;
+}

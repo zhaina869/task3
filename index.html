@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<head>
+  <title>CSS Table and Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Заголовок с ID -->
+  <h1 id="page-title">Student Grades Table</h1>
+
+  <!-- Таблица -->
+  </table>
+  <table border="1" width="100%">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="2">Alice</td>
+        <td>Math</td>
+        <td>90</td>
+      </tr>
+      <tr>
+        <td>Science</td>
+        <td>85</td>
+      </tr>
+      <tr class="highlight-row">
+        <td>Bob</td>
+        <td colspan="2">Excellent performance</td>
+      </tr>
+      <tr>
+        <td>Charlie</td>
+        <td>History</td>
+        <td>88</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Заголовок формы -->
+  <h2>Feedback Form</h2>
+
+  <!-- Форма с классом -->
+  <form class="feedback-form" action="#" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="role">Role:</label>
+    <select id="role" name="role">
+      <option value="student">Student</option>
+      <option value="teacher">Teacher</option>
+      <option value="other">Other</option>
+    </select>
+
+    <label>Do you like this assignment?</label>
+    <label><input type="radio" name="like" value="yes"> Yes</label>
+    <label><input type="radio" name="like" value="no"> No</label>
+
+    <label for="comments">Comments:</label>
+    <textarea id="comments" name="comments" rows="4"></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>
